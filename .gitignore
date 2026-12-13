@@ -25,3 +25,8 @@ backend/generated_plots/**
 **.json
 
 planning.md
+
+unneeded**
+**.md
+**.csv
+**.png
